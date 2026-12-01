@@ -1,0 +1,21 @@
+import { Logo } from "./Logo";
+
+export function Footer() {
+  return (
+    <footer className="mx-auto max-w-6xl px-5 pb-10 pt-16">
+      <div className="flex flex-col justify-between gap-8 border-t border-moss/15 pt-10 md:flex-row">
+        <div>
+          <Logo className="text-4xl" />
+          <p className="font-display mt-3 text-lg">When your idea just clicks.</p>
+        </div>
+        <div className="space-y-1 text-sm">
+          <p className="label mb-3 text-sage">Contact</p>
+          <p>hello@clicked.example</p>
+          <p>+971 00 000 0000</p>
+          <p>City, UAE</p>
+        </div>
+      </div>
+      <p className="mt-10 text-xs text-moss/60">© 2026 Clicked. All rights reserved.</p>
+    </footer>
+  );
+}
