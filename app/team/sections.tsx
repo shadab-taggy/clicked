@@ -98,11 +98,11 @@ export function PeopleBehindClicked() {
     <section className="mx-auto max-w-6xl px-5 pb-20 md:pb-28">
       <hr className="border-moss/15" />
       <Reveal className="mt-14">
-        <h2 className="h-display max-w-lg text-[clamp(1.8rem,3.8vw,3rem)] leading-[1.1]">
+        <h2 className="h-display whitespace-nowrap text-center text-[clamp(1.35rem,5.2vw,3rem)] leading-[1.1]">
           Meet the people behind Clicked
         </h2>
       </Reveal>
-      <ul className="mt-12 grid grid-cols-1 gap-x-6 gap-y-10 sm:grid-cols-2 lg:max-w-3xl">
+      <ul className="mt-12 grid grid-cols-1 gap-x-6 gap-y-10 sm:grid-cols-2 lg:max-w-3xl mx-auto">
         {people.map((person, i) => (
           <Reveal key={i} delay={i * 80}>
             <PersonCard person={person} />
