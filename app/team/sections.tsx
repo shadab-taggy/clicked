@@ -41,14 +41,14 @@ export function TeamHero() {
   return (
     <section className="overflow-hidden bg-mist/60">
       <div className="mx-auto max-w-6xl px-5 pt-14 md:pt-0">
-        <div className="rise md:py-24">
+        <div className="rise mx-auto text-center md:py-24">
           <p className="label text-sage">Our team</p>
           <h1 className="h-display mt-5 text-[clamp(2.4rem,5.6vw,4.2rem)]">
             The people
             <br />
             behind Clicked.
           </h1>
-          <p className="mt-6 max-w-md text-lg leading-relaxed text-moss/80">
+          <p className="mx-auto mt-6 max-w-md text-lg leading-relaxed text-moss/80">
             Our team is at the heart of everything we do, from advising founders and shaping ideas to
             building the software that makes them click.
           </p>
