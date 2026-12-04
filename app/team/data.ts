@@ -19,24 +19,3 @@ export const techTeam: Person[] = [
   { name: "Nadeem", role: "Senior Software Developer", tone: "blush", photo: "/team/nadeem.jpg" },
   { name: "Mohammad Shadab", role: "Software Developer", tone: "mist", photo: "/team/shadab.jpg" },
 ];
-
-// Three columns of the hero photo mosaic. `tall` tiles are taller than the rest.
-export type MosaicTile = { src: string; tone: Tone; tall?: boolean; bottom?: boolean };
-
-export const mosaic: MosaicTile[][] = [
-  [
-    { src: "/team/mark.jpg", tone: "sage", tall: true },
-    { src: "/team/annie.jpg", tone: "mist" },
-    { src: "/team/shadab.jpg", tone: "blush" },
-  ],
-  [
-    { src: "/team/nadeem.jpg", tone: "blush" },
-    { src: "/team/monique.jpg", tone: "mist", tall: true },
-    { src: "/team/mark.jpg", tone: "sage" },
-  ],
-  [
-    { src: "/team/annie.jpg", tone: "mist", tall: true },
-    { src: "/team/shadab.jpg", tone: "sage" },
-    { src: "/team/nadeem.jpg", tone: "blush" },
-  ],
-];

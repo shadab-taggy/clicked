@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { Reveal } from "../components/Reveal";
-import { mosaic, people, techTeam, values, type Person, type Tone } from "./data";
+import { people, techTeam, values, type Person, type Tone } from "./data";
 
 const toneBg: Record<Tone, string> = {
   mist: "bg-mist",
@@ -40,7 +40,7 @@ function Portrait({ person, className }: { person: Person; className: string }) 
 export function TeamHero() {
   return (
     <section className="overflow-hidden bg-mist/60">
-      <div className="mx-auto grid max-w-6xl items-center gap-10 px-5 pt-14 md:grid-cols-[1fr_1.1fr] md:pt-0">
+      <div className="mx-auto max-w-6xl px-5 pt-14 md:pt-0">
         <div className="rise md:py-24">
           <p className="label text-sage">Our team</p>
           <h1 className="h-display mt-5 text-[clamp(2.4rem,5.6vw,4.2rem)]">
@@ -54,33 +54,6 @@ export function TeamHero() {
           </p>
         </div>
 
-        <div aria-hidden className="relative flex h-[22rem] gap-3 md:h-[30rem] md:gap-4">
-          {mosaic.map((column, c) => (
-            <div
-              key={c}
-              className={`flex flex-1 flex-col gap-3 md:gap-4 ${
-                c === 1 ? "-translate-y-12 md:-translate-y-20" : "translate-y-6 md:-translate-y-4"
-              }`}
-            >
-              {column.map((tile, i) => (
-                <div
-                  key={i}
-                  className={`relative overflow-hidden rounded-2xl ${toneBg[tile.tone]} ${
-                    tile.tall ? "h-40 md:h-60" : "h-28 md:h-44"
-                  }`}
-                >
-                  <Image
-                    src={tile.src}
-                    alt=""
-                    fill
-                    sizes="(min-width: 768px) 190px, 33vw"
-                    className="object-cover object-top"
-                  />
-                </div>
-              ))}
-            </div>
-          ))}
-        </div>
       </div>
     </section>
   );
