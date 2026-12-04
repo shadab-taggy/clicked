@@ -102,7 +102,7 @@ export function PeopleBehindClicked() {
           Meet the people behind Clicked
         </h2>
       </Reveal>
-      <ul className="mt-12 grid grid-cols-1 gap-x-6 gap-y-10 sm:grid-cols-3">
+      <ul className="mt-12 grid grid-cols-1 gap-x-6 gap-y-10 sm:grid-cols-2 lg:max-w-3xl">
         {people.map((person, i) => (
           <Reveal key={i} delay={i * 80}>
             <PersonCard person={person} />
