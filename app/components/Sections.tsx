@@ -425,18 +425,6 @@ export function Work() {
               />
             </div>
           </Reveal>
-          <Reveal delay={100} className="overflow-hidden rounded-[1.75rem] bg-mist p-5 md:p-8">
-            <div className="overflow-hidden rounded-2xl border border-moss/10 shadow-[0_20px_50px_-25px_rgba(61,68,56,0.5)]">
-              <Image
-                src="/work/billing-quotation.jpg"
-                alt="Billing app quotation form with length and width measurements, GST and totals"
-                width={1505}
-                height={690}
-                sizes="(min-width: 1152px) 1050px, 100vw"
-                className="block h-auto w-full"
-              />
-            </div>
-          </Reveal>
         </div>
         <Reveal delay={150} className="rounded-[1.75rem] bg-moss p-7 text-ivory md:p-9">
           <ul className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
