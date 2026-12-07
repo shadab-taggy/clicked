@@ -4,6 +4,7 @@ import {
   BuiltAround,
   Contact,
   Hero,
+  Pricing,
   Process,
   Services,
   Stack,
@@ -22,6 +23,7 @@ export default function Home() {
         <Work />
         <Stack />
         <Process />
+        <Pricing />
         <Testimonials />
         <Contact />
       </main>

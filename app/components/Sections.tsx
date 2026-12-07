@@ -527,6 +527,51 @@ const quotes = [
   { name: "Client name", role: "Operations lead, Company", text: "Placeholder: our CRM went from a spreadsheet to something the whole team uses every day." },
 ];
 
+const pricing = [
+  {
+    name: "Business review",
+    price: "from USD 500",
+    body: "A focused 90-minute session where we dig into your business and give you practical, honest advice you can act on straight away.",
+  },
+  {
+    name: "Discovery call",
+    price: "free",
+    body: "A relaxed 15-minute chat to see how we can help.",
+  },
+];
+
+export function Pricing() {
+  return (
+    <section id="pricing" className="mx-auto grid max-w-6xl gap-10 px-5 py-20 md:grid-cols-[1fr_1.1fr] md:gap-16">
+      <Reveal>
+        <p className="label mb-4 text-sage">Pricing</p>
+        <h2 className="h-display text-4xl md:text-6xl">Fair pricing, because we remember what it’s like.</h2>
+        <p className="mt-5 max-w-md font-light leading-relaxed">
+          When Annie started out, she had a very small budget and a big dream. She knows how much every pound
+          and dirham counts when you’re building something, so we’ve kept our pricing competitive and fair.
+        </p>
+        <p className="mt-4 max-w-md font-light leading-relaxed">
+          Every project is different, so we price each one based on what you actually need. No one-size-fits-all
+          packages, and no paying for things you don’t use.
+        </p>
+      </Reveal>
+      <ul className="flex flex-col justify-center gap-5">
+        {pricing.map((item, i) => (
+          <Reveal key={item.name} delay={i * 100}>
+            <li className="rounded-[1.75rem] bg-mist/60 p-7">
+              <div className="flex items-baseline justify-between gap-4">
+                <p className="font-display text-2xl leading-tight">{item.name}</p>
+                <p className="shrink-0 text-lg font-medium text-sage">{item.price}</p>
+              </div>
+              <p className="mt-3 font-light leading-relaxed text-moss/80">{item.body}</p>
+            </li>
+          </Reveal>
+        ))}
+      </ul>
+    </section>
+  );
+}
+
 export function Testimonials() {
   return (
     <section id="clients" className="mx-auto grid max-w-6xl items-center gap-10 px-5 py-20 md:grid-cols-[1fr_1.2fr]">
