@@ -10,7 +10,11 @@ export function Footer() {
         </div>
         <div className="space-y-1 text-sm">
           <p className="label mb-3 text-sage">Contact</p>
-          <p>hello@clicked.example</p>
+          <p>
+            <a href="mailto:hello@it-clicked.com" className="transition-opacity hover:opacity-60">
+              hello@it-clicked.com
+            </a>
+          </p>
           <p>+971 00 000 0000</p>
           <p>City, UAE</p>
         </div>

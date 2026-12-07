@@ -811,6 +811,12 @@ export function Contact() {
             <p className="mt-4 max-w-sm font-light opacity-80">
               Send us a message, we will review your requirements and if we can help we will be in touch.
             </p>
+            <a
+              href="mailto:hello@it-clicked.com"
+              className="mt-6 inline-block text-sm font-medium underline underline-offset-4"
+            >
+              hello@it-clicked.com
+            </a>
           </div>
 
           {sent ? (
@@ -822,7 +828,10 @@ export function Contact() {
             <form
               onSubmit={(e) => {
                 e.preventDefault();
-                // TODO: wire to a real endpoint; nothing is stored or sent yet.
+                // Static site, so there is no server to post to: open the visitor's mail app, pre-filled.
+                const data = new FormData(e.currentTarget);
+                const body = `Name: ${data.get("name")}\nEmail: ${data.get("email")}\nNeed: ${data.get("type")}\n\n${data.get("message")}`;
+                window.location.href = `mailto:hello@it-clicked.com?subject=${encodeURIComponent(`Enquiry from ${data.get("name")}`)}&body=${encodeURIComponent(body)}`;
                 setSent(true);
               }}
               className="grid gap-3"
