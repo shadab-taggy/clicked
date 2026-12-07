@@ -400,6 +400,42 @@ export function Work() {
           </a>
         </div>
       </Reveal>
+
+      <Reveal className="mt-4 grid items-center gap-8 overflow-hidden rounded-[1.75rem] bg-blush p-5 md:grid-cols-[1fr_1.3fr] md:gap-12 md:p-8">
+        <div className="md:order-1">
+          <p className="label mb-4 text-sage">Case study: Billing &amp; invoicing</p>
+          <h3 className="h-display text-3xl md:text-4xl">Offline billing &amp; invoicing app</h3>
+          <p className="mt-4 font-light leading-relaxed">
+            A local-first desktop billing app that generates GST-ready invoices from measurements, tracks every
+            client&apos;s full payment history and runs completely offline with one-click backup, with no monthly
+            fees. Built-in analytics show daily revenue, outstanding dues and top clients.
+          </p>
+          <a
+            href="https://swift-softwares-site.vercel.app/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="mt-6 inline-block text-sm font-medium underline underline-offset-4"
+          >
+            View the project
+          </a>
+        </div>
+        <a
+          href="https://swift-softwares-site.vercel.app/"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="View the billing app project"
+          className="block overflow-hidden rounded-2xl border border-moss/10 shadow-[0_20px_50px_-25px_rgba(61,68,56,0.5)] transition-transform hover:-translate-y-0.5 md:order-2"
+        >
+          <Image
+            src="/work/billing-dashboard.jpg"
+            alt="Billing app dashboard showing sales, purchases, expenses and recent invoices"
+            width={1505}
+            height={690}
+            sizes="(min-width: 768px) 640px, 100vw"
+            className="block h-auto w-full"
+          />
+        </a>
+      </Reveal>
     </section>
   );
 }
