@@ -658,8 +658,11 @@ export function Process() {
 }
 
 const quotes = [
-  { name: "Client name", role: "Founder, Company", text: "Placeholder: they understood the business first and the software second. That made all the difference." },
-  { name: "Client name", role: "Operations lead, Company", text: "Placeholder: our CRM went from a spreadsheet to something the whole team uses every day." },
+  {
+    name: "Lucy",
+    role: "England",
+    text: "I reached out to Annie as I wanted to setup my business. Together she literally walked me through everything from marketing to my financial model.",
+  },
 ];
 
 const pricing = [
@@ -781,7 +784,7 @@ export function Testimonials() {
           <Reveal key={i} delay={i * 120} className={i ? "md:ml-10" : ""}>
             <figure className="rounded-3xl bg-white/70 p-6 shadow-[0_12px_40px_-20px_rgba(61,68,56,0.35)]">
               <div className="flex items-center gap-3">
-                <span className="grid size-10 place-items-center rounded-full bg-sage font-display text-ivory">C</span>
+                <span className="grid size-10 place-items-center rounded-full bg-sage font-display text-ivory">{q.name[0]}</span>
                 <figcaption>
                   <p className="text-sm font-medium">{q.name}</p>
                   <p className="text-xs text-moss/60">{q.role}</p>
