@@ -365,7 +365,6 @@ export function Work() {
       </div>
 
       <Reveal className="mx-auto mt-24 max-w-2xl text-center">
-        <p className="label mb-4 text-sage">Case study: Education</p>
         <h2 className="h-display text-4xl md:text-6xl">School management, in one place</h2>
         <p className="mt-4 font-light">
           A complete web-based admin system we built for a school to manage students, staff and money, replacing
