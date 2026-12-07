@@ -72,25 +72,26 @@ export default function AboutPage() {
 
         <section>
           <div className="mx-auto max-w-6xl px-5 py-20 md:py-24">
-            <Reveal className="mx-auto max-w-xl text-center">
+            <Reveal className="mx-auto max-w-2xl text-center">
               <h2 className="h-display text-[clamp(1.8rem,3.8vw,3rem)] leading-[1.1]">
-                Straight talk, fair pricing.
+                Because sometimes you need help getting your ideas to click into place
               </h2>
               <p className="mt-5 text-lg font-medium text-moss/70">
-                Working with Clicked means a small, dedicated team who are firmly in your corner.
+                Whether you’ve got a big idea, a business that needs a fresh perspective or tech that just
+                isn’t working for you, we’d love to hear from you.
               </p>
               <div className="mt-8 flex flex-wrap justify-center gap-3">
                 <Link
                   href="/#contact"
                   className="rounded-full bg-moss px-6 py-3 text-sm font-medium text-ivory transition-transform active:scale-[0.97]"
                 >
-                  Book a discovery call
+                  Send us a message
                 </Link>
                 <Link
-                  href="/team"
+                  href="/#contact"
                   className="rounded-full border border-moss/25 px-6 py-3 text-sm font-medium transition-opacity hover:opacity-60"
                 >
-                  Meet the team
+                  Book a free discovery call
                 </Link>
               </div>
             </Reveal>
