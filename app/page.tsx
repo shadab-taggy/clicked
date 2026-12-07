@@ -9,6 +9,7 @@ import {
   Services,
   Stack,
   Testimonials,
+  WhatWeDo,
   Work,
   WorkWithUs,
 } from "./components/Sections";
@@ -19,6 +20,7 @@ export default function Home() {
       <Nav />
       <main>
         <Hero />
+        <WhatWeDo />
         <Services />
         <BuiltAround />
         <Work />

@@ -139,6 +139,50 @@ function DesktopVisual() {
   );
 }
 
+const whatWeDo = [
+  {
+    t: "Build your business",
+    d: "Whether you’re starting out or ready for the next stage, we’ll help you shape a clear plan and put the right foundations in place.",
+  },
+  {
+    t: "Review your business",
+    d: "Sometimes you need a fresh pair of eyes. We’ll take an honest look at how things are running and show you where the opportunities, gaps and quick wins are.",
+  },
+  {
+    t: "Build or develop your tech",
+    d: "From choosing the right tools to developing a platform or app, we’ll guide you through it, so you know exactly what you’re paying for and why.",
+  },
+  {
+    t: "Additional support",
+    d: "We also offer ad hoc services, from people and culture advice to a complimentary 15-minute discovery call. If you’re not sure where to start, that call is the perfect first step.",
+  },
+];
+
+export function WhatWeDo() {
+  return (
+    <section id="what-we-do" className="mx-auto max-w-6xl px-5 py-20">
+      <Reveal className="mx-auto max-w-2xl text-center">
+        <h2 className="h-display text-4xl md:text-6xl">What we do</h2>
+        <p className="mt-4 font-light leading-relaxed">
+          Clicked is a boutique consultancy. We work with a small number of clients at a time, which means you
+          get our full attention, not a junior team member reading from a script.
+        </p>
+      </Reveal>
+      <ul className="mt-12 grid gap-4 md:grid-cols-2">
+        {whatWeDo.map((item, i) => (
+          <Reveal key={item.t} delay={(i % 2) * 90}>
+            <li className="flex h-full flex-col gap-3 rounded-[1.75rem] bg-mist/60 p-7 md:p-9">
+              <span className="label text-sage">0{i + 1}</span>
+              <h3 className="font-display text-2xl font-medium md:text-3xl">{item.t}</h3>
+              <p className="font-light leading-relaxed text-moss/80">{item.d}</p>
+            </li>
+          </Reveal>
+        ))}
+      </ul>
+    </section>
+  );
+}
+
 export function Services() {
   return (
     <section id="services" className="mx-auto max-w-6xl px-5 py-20">
