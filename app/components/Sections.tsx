@@ -799,7 +799,7 @@ export function Testimonials() {
   );
 }
 
-const types = ["Website", "Mobile app", "Desktop app", "CRM", "AI solution", "Dashboard", "Advisory"];
+const types = ["Website", "Mobile app", "Desktop app", "CRM", "AI solution", "Dashboard", "Business advice", "SEO / AEO"];
 
 export function Contact() {
   const [sent, setSent] = useState(false);
@@ -811,7 +811,7 @@ export function Contact() {
           <div>
             <h2 className="h-display text-4xl md:text-6xl">Make it click.</h2>
             <p className="mt-4 max-w-sm font-light opacity-80">
-              Tell us what you’re thinking about. We’ll reply within one working day to set up a discovery call.
+              Send us a message, we will review your requirements and if we can help we will be in touch.
             </p>
           </div>
 
