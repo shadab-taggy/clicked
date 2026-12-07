@@ -15,7 +15,11 @@ export function Footer() {
               hello@it-clicked.com
             </a>
           </p>
-          <p>+971 00 000 0000</p>
+          <p>
+            <a href="tel:+971521026110" className="transition-opacity hover:opacity-60">
+              +971 521026110
+            </a>
+          </p>
           <p>City, UAE</p>
         </div>
       </div>
