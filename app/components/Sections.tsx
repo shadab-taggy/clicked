@@ -9,21 +9,33 @@ export function Hero() {
     <section id="top" className="mx-auto grid max-w-6xl items-center gap-10 px-5 pb-20 pt-14 md:grid-cols-[1.2fr_1fr] md:pt-24">
       <div>
         <p className="label rise mb-6 text-sage">Business &amp; tech advisory</p>
-        <h1 className="h-display rise text-[clamp(2.6rem,6.2vw,4.8rem)]" style={{ animationDelay: "80ms" }}>
-          When your idea
-          <br />
-          just clicks.
+        <h1 className="h-display rise text-[clamp(2.1rem,4.6vw,3.7rem)]" style={{ animationDelay: "80ms" }}>
+          Business and tech advice from people who’ve been where you are.
         </h1>
         <p className="rise mt-6 max-w-md text-base font-light leading-relaxed" style={{ animationDelay: "160ms" }}>
-          Strategy and the software to build it. Websites, apps, CRM, AI and
-          dashboards, from first conversation to launch.
+          Clicked was founded by Mark and Annie to give business owners the honest, practical guidance they
+          wish they’d had themselves. No jargon, no runaround, just real advice from people who genuinely care
+          how things turn out for you.
         </p>
+        <ul className="rise mt-6 grid gap-2 text-sm" style={{ animationDelay: "200ms" }}>
+          {[
+            "Business advisory & strategy",
+            "Website",
+            "Mobile apps",
+            "SEO & AEO reviews and implementation",
+          ].map((t) => (
+            <li key={t} className="flex items-center gap-3">
+              <span className="size-2 shrink-0 rounded-full bg-sage" />
+              {t}
+            </li>
+          ))}
+        </ul>
         <div className="rise mt-8 flex flex-wrap gap-3" style={{ animationDelay: "240ms" }}>
           <a
             href="#contact"
             className="rounded-full bg-moss px-6 py-3.5 text-sm font-medium text-ivory transition-transform active:scale-[0.97]"
           >
-            Book a discovery call
+            Book your free 15-minute call
           </a>
           <a
             href="#services"
