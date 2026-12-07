@@ -373,7 +373,7 @@ export function Work() {
           className="block overflow-hidden rounded-2xl border border-moss/10 shadow-[0_20px_50px_-25px_rgba(61,68,56,0.5)] transition-transform hover:-translate-y-0.5"
         >
           <Image
-            src="/work/school-dashboard.png"
+            src="/work/school-dashboard-live.png"
             alt="School Management System dashboard showing fee collection, expenses and financial summary"
             width={2544}
             height={1363}
