@@ -572,6 +572,63 @@ export function Pricing() {
   );
 }
 
+const workSteps = [
+  { t: "Send us a message", d: "Tell us a little about you, your business and what’s on your mind." },
+  {
+    t: "Let’s have a chat",
+    d: "We’ll jump on a call to understand what you need and get a feel for whether we’re the right fit, for you and for us.",
+  },
+  {
+    t: "Get your proposal",
+    d: "If we’re a good match, we’ll send you a clear proposal and agreement, with no hidden extras and no surprises.",
+  },
+];
+
+export function WorkWithUs() {
+  return (
+    <section id="work-with-us" className="bg-mist/60 py-20">
+      <div className="mx-auto max-w-6xl px-5">
+        <Reveal className="mx-auto max-w-2xl text-center">
+          <h2 className="h-display text-4xl md:text-6xl">How to work with us</h2>
+          <p className="mt-4 font-light">Simple, honest and no pressure.</p>
+        </Reveal>
+        <ol className="mt-12 grid gap-5 md:grid-cols-3">
+          {workSteps.map((step, i) => (
+            <Reveal key={step.t} delay={i * 90}>
+              <li className="flex h-full flex-col gap-3 rounded-[1.75rem] bg-ivory p-7">
+                <span className="text-lg text-sage">{String(i + 1).padStart(2, "0")}</span>
+                <h3 className="font-display text-2xl leading-tight">{step.t}</h3>
+                <p className="font-light leading-relaxed text-moss/80">{step.d}</p>
+              </li>
+            </Reveal>
+          ))}
+        </ol>
+        <Reveal className="mx-auto mt-10 max-w-2xl text-center">
+          <p className="font-light leading-relaxed text-moss/80">
+            We’re selective about who we work with because we want every partnership to be a good one. That
+            works both ways, and we’d always rather be honest upfront than take on a project we can’t do
+            justice to.
+          </p>
+        </Reveal>
+        <Reveal className="mx-auto mt-16 max-w-2xl border-t border-moss/15 pt-14 text-center">
+          <h3 className="h-display text-3xl md:text-4xl">Who we work with</h3>
+          <p className="mt-4 font-light leading-relaxed text-moss/80">
+            Our experience is mainly with businesses in the UAE and the UK, so we understand the opportunities
+            and challenges in both markets. That said, we’re happy to work with clients further afield
+            depending on what you need, so if you’re based elsewhere, just get in touch.
+          </p>
+          <a
+            href="#contact"
+            className="mt-8 inline-block rounded-full bg-moss px-6 py-3.5 text-sm font-medium text-ivory transition-transform active:scale-[0.97]"
+          >
+            Send us a message
+          </a>
+        </Reveal>
+      </div>
+    </section>
+  );
+}
+
 export function Testimonials() {
   return (
     <section id="clients" className="mx-auto grid max-w-6xl items-center gap-10 px-5 py-20 md:grid-cols-[1fr_1.2fr]">

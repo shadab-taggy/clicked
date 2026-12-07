@@ -10,6 +10,7 @@ import {
   Stack,
   Testimonials,
   Work,
+  WorkWithUs,
 } from "./components/Sections";
 
 export default function Home() {
@@ -24,6 +25,7 @@ export default function Home() {
         <Stack />
         <Process />
         <Pricing />
+        <WorkWithUs />
         <Testimonials />
         <Contact />
       </main>
