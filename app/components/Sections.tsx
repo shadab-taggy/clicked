@@ -374,19 +374,21 @@ export function Work() {
         >
           <Image
             src="/work/school-dashboard.png"
-            alt="School management dashboard showing fees collected, expenses, salary paid and petty cash"
-            width={1078}
-            height={598}
+            alt="School Management System dashboard showing fee collection, expenses and financial summary"
+            width={2544}
+            height={1363}
             sizes="(min-width: 768px) 640px, 100vw"
             className="block h-auto w-full"
           />
         </a>
         <div>
-          <p className="label mb-4 text-sage">Also built</p>
+          <p className="label mb-4 text-sage">Case study: Education</p>
           <h3 className="h-display text-3xl md:text-4xl">School management system</h3>
           <p className="mt-4 font-light leading-relaxed">
-            A dashboard for running a school day to day: fee collection, expenses, staff salary and petty cash,
-            with students and pending payments in one view.
+            A complete web-based admin system for a school to manage students, staff and money in one place: fee
+            collection with receipts, salary tracking, petty cash and a live financial dashboard. Admins can
+            generate bulk fees, track defaulters, export data and print salary slips, instead of juggling paper
+            registers and spreadsheets.
           </p>
           <a
             href="https://swift-softwares-site.vercel.app/"
