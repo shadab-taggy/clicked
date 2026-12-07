@@ -17,7 +17,7 @@ export function Footer() {
           </p>
           <p>
             <a href="tel:+971521026110" className="transition-opacity hover:opacity-60">
-              +971 521026110
+              +971 52 102 6110
             </a>
           </p>
           <p>City, UAE</p>
