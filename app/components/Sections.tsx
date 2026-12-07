@@ -10,26 +10,13 @@ export function Hero() {
       <div>
         <p className="label rise mb-6 text-sage">Business &amp; tech advisory</p>
         <h1 className="h-display rise text-[clamp(2.1rem,4.6vw,3.7rem)]" style={{ animationDelay: "80ms" }}>
-          Business and tech advice from people who’ve been where you are.
+          A business &amp; tech advisory agency.
         </h1>
         <p className="rise mt-6 max-w-md text-base font-light leading-relaxed" style={{ animationDelay: "160ms" }}>
-          Clicked was founded by Mark and Annie to give business owners the honest, practical guidance they
-          wish they’d had themselves. No jargon, no runaround, just real advice from people who genuinely care
-          how things turn out for you.
+          Clicked is a business and tech advisory agency built by founders who’ve faced the same decisions
+          you’re facing. From a full business review to building or upgrading your tech platform, we bring
+          real experience and a talented team to every project.
         </p>
-        <ul className="rise mt-6 grid gap-2 text-sm" style={{ animationDelay: "200ms" }}>
-          {[
-            "Business advisory & strategy",
-            "Website",
-            "Mobile apps",
-            "SEO & AEO reviews and implementation",
-          ].map((t) => (
-            <li key={t} className="flex items-center gap-3">
-              <span className="size-2 shrink-0 rounded-full bg-sage" />
-              {t}
-            </li>
-          ))}
-        </ul>
         <div className="rise mt-8 flex flex-wrap gap-3" style={{ animationDelay: "240ms" }}>
           <a
             href="#contact"
@@ -46,24 +33,17 @@ export function Hero() {
         </div>
       </div>
 
-      <div className="rise mx-auto w-full max-w-[640px]" style={{ animationDelay: "200ms" }}>
-        <Image
-          src="/hero/hand-phone.jpg"
-          alt="A hand holding a phone showing the Clicked website"
-          width={1333}
-          height={1180}
-          priority
-          sizes="(min-width: 768px) 640px, 100vw"
-          quality={90}
-          className="h-auto w-full"
-          style={{
-            // feather the photo's edges so its backdrop dissolves into the page
-            maskImage:
-              "linear-gradient(to right, transparent, #000 7%, #000 93%, transparent), linear-gradient(to bottom, #000 94%, transparent)",
-            maskComposite: "intersect",
-            WebkitMaskComposite: "source-in",
-          }}
-        />
+      <div className="rise mx-auto w-full max-w-[460px]" style={{ animationDelay: "200ms" }}>
+        <div className="relative aspect-[2/3] overflow-hidden rounded-[2rem] bg-mist">
+          <Image
+            src="/hero/annie-laptop.jpg"
+            alt="Annie, co-founder of Clicked, sitting with her laptop"
+            fill
+            priority
+            sizes="(min-width: 768px) 460px, 100vw"
+            className="object-cover"
+          />
+        </div>
       </div>
     </section>
   );
@@ -153,20 +133,34 @@ function DesktopVisual() {
 
 const whatWeDo = [
   {
-    t: "Build your business",
-    d: "Whether you’re starting out or ready for the next stage, we’ll help you shape a clear plan and put the right foundations in place.",
+    t: "Business reviews",
+    d: "An honest, thorough look at how your business really runs. We dig into your operations, finances, processes and people to find what’s holding you back, and give you a clear, practical plan to fix it.",
+    img: "/process/discover.webp",
+    alt: "A notebook, pencil and sketches on a wooden table by a window",
   },
   {
-    t: "Review your business",
-    d: "Sometimes you need a fresh pair of eyes. We’ll take an honest look at how things are running and show you where the opportunities, gaps and quick wins are.",
+    t: "Tech platform build",
+    d: "Got an idea for a platform, app or system? We’ll help you shape it, plan it and build it properly the first time, so the technology fits your business rather than the other way round.",
+    img: "/process/build.webp",
+    alt: "A laptop, keyboard and plant on a desk at dusk",
   },
   {
-    t: "Build or develop your tech",
-    d: "From choosing the right tools to developing a platform or app, we’ll guide you through it, so you know exactly what you’re paying for and why.",
+    t: "Tech platform enhancement",
+    d: "Already have a platform that’s not quite pulling its weight? We’ll find the gaps, sort out the pain points and make it faster, simpler and ready to grow with you.",
+    img: "/process/design.webp",
+    alt: "Printed wireframes and colour swatches on a designer's desk",
   },
   {
-    t: "Additional support",
-    d: "We also offer ad hoc services, from people and culture advice to a complimentary 15-minute discovery call. If you’re not sure where to start, that call is the perfect first step.",
+    t: "Ongoing advisory",
+    d: "Sometimes you just need someone in your corner. We work alongside you as a trusted sounding board for the big decisions, the next steps and everything in between.",
+    img: "/process/grow.webp",
+    alt: "A young plant in a terracotta pot by a sunny window",
+  },
+  {
+    t: "SEO & AEO",
+    d: "Get found by search engines and AI assistants. We review how your business shows up today and put in place the changes that bring the right customers to you.",
+    img: "/process/launch.webp",
+    alt: "A mug on a windowsill overlooking a city skyline at sunrise",
   },
 ];
 
@@ -176,21 +170,13 @@ export function WhatWeDo() {
       <Reveal className="mx-auto max-w-2xl text-center">
         <h2 className="h-display text-4xl md:text-6xl">What we do</h2>
         <p className="mt-4 font-light leading-relaxed">
-          Clicked is a boutique consultancy. We work with a small number of clients at a time, which means you
-          get our full attention, not a junior team member reading from a script.
+          Clicked is a boutique consultancy, and we keep it that way on purpose. We take on only a handful of
+          clients at a time, so you get our full attention and our most experienced people.
+        </p>
+        <p className="mt-4 font-medium leading-relaxed">
+          Whether you need a fresh pair of eyes or a full rebuild, we meet you where you are.
         </p>
       </Reveal>
-      <ul className="mt-12 grid gap-4 md:grid-cols-2">
-        {whatWeDo.map((item, i) => (
-          <Reveal key={item.t} delay={(i % 2) * 90}>
-            <li className="flex h-full flex-col gap-3 rounded-[1.75rem] bg-mist/60 p-7 md:p-9">
-              <span className="label text-sage">0{i + 1}</span>
-              <h3 className="font-display text-2xl font-medium md:text-3xl">{item.t}</h3>
-              <p className="font-light leading-relaxed text-moss/80">{item.d}</p>
-            </li>
-          </Reveal>
-        ))}
-      </ul>
     </section>
   );
 }
@@ -285,8 +271,10 @@ export function BuiltAround() {
         <p className="label mb-4 text-sage">Built around you</p>
         <h2 className="h-display text-4xl md:text-6xl">Systems your team actually uses</h2>
         <p className="mt-4 max-w-md font-light leading-relaxed">
-          We start with how your business really works, then build the CRM,
-          dashboard or app around it, on every screen your team and customers use.
+          We start with how your business really works, then build the CRM, dashboard or app around it. We will
+          be with you every step of the way, and you can be as hands on or hands off as you like. We want to
+          make building your tech platform seamless and straightforward, which is why we give you experts only
+          we would work with.
         </p>
         <ul className="mt-6 grid gap-3 text-sm">
           {[
@@ -313,7 +301,15 @@ export function Work() {
     <section id="work" className="mx-auto max-w-6xl px-5 py-20">
       <Reveal className="mx-auto max-w-2xl text-center">
         <p className="label mb-4 text-sage">Selected work</p>
-        <h2 className="h-display text-4xl md:text-6xl">Taggy, end to end</h2>
+        <h2 className="h-display text-4xl md:text-6xl">Examples of our work</h2>
+        <p className="mt-4 font-light">
+          From apps to CRMs, website rebuilds and helping business owners create their platform, we can assist
+          with all requirements, no matter how small or large.
+        </p>
+      </Reveal>
+
+      <Reveal className="mx-auto mt-20 max-w-2xl text-center">
+        <h3 className="h-display text-4xl md:text-6xl">Taggy, end to end</h3>
         <p className="mt-4 font-light">
           A circular fashion marketplace for the UAE. We designed and built the
           mobile app, the web app and the admin CMS that runs it.
@@ -494,14 +490,6 @@ export function Stack() {
   );
 }
 
-const steps = [
-  { n: "01", t: "Discover", d: "We learn your business, goals and constraints in a short discovery call, then agree what success looks like.", img: "/process/discover.webp", alt: "A notebook, pencil and sketches on a wooden table by a window" },
-  { n: "02", t: "Design", d: "A clear plan and a clickable design, so you see the product before we build it.", img: "/process/design.webp", alt: "Printed wireframes and colour swatches on a designer's desk" },
-  { n: "03", t: "Build", d: "Short sprints with regular demos. You see working software every week or two.", img: "/process/build.webp", alt: "A laptop, keyboard and plant on a desk at dusk" },
-  { n: "04", t: "Launch", d: "Testing, deployment and handover, with your team trained and ready.", img: "/process/launch.webp", alt: "A mug on a windowsill overlooking a city skyline at sunrise" },
-  { n: "05", t: "Grow", d: "Ongoing support and improvements as you learn from real users.", img: "/process/grow.webp", alt: "A young plant in a terracotta pot by a sunny window" },
-];
-
 // A horizontal strip that drifts on its own, loops forever, and can still be
 // scrolled by drag, trackpad or touch. Content must be rendered three times.
 function AutoScroller({ children, className = "" }: { children: React.ReactNode; className?: string }) {
@@ -616,15 +604,14 @@ export function Process() {
     <section id="process" className="py-20">
       <Reveal className="mx-auto max-w-2xl px-5 text-center">
         <h2 className="h-display text-4xl md:text-6xl">How it clicks</h2>
-        <p className="mt-4 font-light">Five steps, no surprises.</p>
       </Reveal>
       <AutoScroller className="no-scrollbar mt-12 cursor-grab select-none overflow-x-auto">
         <div className="flex w-max">
           {[0, 1, 2].map((copy) => (
             <div key={copy} aria-hidden={copy !== 1} className="flex shrink-0 gap-4 pr-4">
-              {steps.map((s) => (
+              {whatWeDo.map((s, n) => (
                 <article
-                  key={s.n}
+                  key={s.t}
                   className="relative flex min-h-[361px] w-[270px] shrink-0 flex-col justify-between overflow-hidden rounded-[1.75rem] bg-mist p-7 sm:w-[323px]"
                 >
                   <Image
@@ -640,9 +627,9 @@ export function Process() {
                     aria-hidden
                     className="absolute inset-0 bg-gradient-to-t from-moss/95 via-moss/60 via-50% to-transparent to-85%"
                   />
-                  <span className="label relative w-fit rounded-full bg-ivory/85 px-3 py-1.5">Step {s.n}</span>
+                  <span className="label relative w-fit rounded-full bg-ivory/85 px-3 py-1.5">0{n + 1}</span>
                   <div className="relative text-ivory">
-                    <h3 className="font-display text-3xl font-medium">{s.t}</h3>
+                    <h3 className="font-display text-2xl font-medium sm:text-3xl">{s.t}</h3>
                     <p className="mt-2 text-sm font-light leading-relaxed">{s.d}</p>
                   </div>
                 </article>
@@ -657,9 +644,14 @@ export function Process() {
 
 const quotes = [
   {
-    name: "Lucy",
-    role: "England",
-    text: "I reached out to Annie as I wanted to setup my business. Together she literally walked me through everything from marketing to my financial model.",
+    name: "Callum",
+    role: "Dubai",
+    text: "Annie helped guide me through a potential business idea I had, together we worked out a financial model, marketing plan and built my website. I loved the way she challenged me and looked through every element of the business and inspected it closely.",
+  },
+  {
+    name: "Katie",
+    role: "Dubai",
+    text: "I am working with the team on building my website for my new business, I am loving every step!",
   },
 ];
 
@@ -683,11 +675,11 @@ export function Pricing() {
         <p className="label mb-4 text-sage">Pricing</p>
         <h2 className="h-display text-4xl md:text-6xl">Fair pricing, because we remember what it’s like.</h2>
         <p className="mt-5 max-w-md font-light leading-relaxed">
-          When Annie started out, she had a very small budget and a big dream. She knows how much every pound
-          and dirham counts when you’re building something, so we’ve kept our pricing competitive and fair.
+          We started out with small budgets and big ambitions, so we know how much every pound and dirham
+          counts when you’re building something. That’s why we keep our pricing competitive and fair.
         </p>
         <p className="mt-4 max-w-md font-light leading-relaxed">
-          Every project is different, so we price each one based on what you actually need. No one-size-fits-all
+          Every project is different, so we price each one on what you actually need. No one-size-fits-all
           packages, and no paying for things you don’t use.
         </p>
       </Reveal>
@@ -709,14 +701,13 @@ export function Pricing() {
 }
 
 const workSteps = [
-  { t: "Send us a message", d: "Tell us a little about you, your business and what’s on your mind." },
   {
-    t: "Let’s have a chat",
-    d: "We’ll jump on a call to understand what you need and get a feel for whether we’re the right fit, for you and for us.",
+    t: "Tell us what you need",
+    d: "Tell us a little about what you need, and we’ll ask more questions to help determine how we can help.",
   },
   {
     t: "Get your proposal",
-    d: "If we’re a good match, we’ll send you a clear proposal and agreement, with no hidden extras and no surprises.",
+    d: "Unfortunately we can’t work with everyone, but if this is something we can support you with, we’ll send you a clear proposal with deliverables and fees.",
   },
 ];
 
@@ -728,7 +719,7 @@ export function WorkWithUs() {
           <h2 className="h-display text-4xl md:text-6xl">How to work with us</h2>
           <p className="mt-4 font-light">Simple, honest and no pressure.</p>
         </Reveal>
-        <ol className="mt-12 grid gap-5 md:grid-cols-3">
+        <ol className="mt-12 grid gap-5 md:grid-cols-2">
           {workSteps.map((step, i) => (
             <Reveal key={step.t} delay={i * 90}>
               <li className="flex h-full flex-col gap-3 rounded-[1.75rem] bg-ivory p-7">

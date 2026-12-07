@@ -49,8 +49,8 @@ export function TeamHero() {
             behind Clicked.
           </h1>
           <p className="mx-auto mt-6 max-w-md text-lg leading-relaxed text-moss/80">
-            Our team is at the heart of everything we do, from advising founders and shaping ideas to
-            building the software that makes them click.
+            Between us we have over 50 years&apos; experience combined, from running businesses to building
+            apps. Our team is at the heart of everything we do.
           </p>
         </div>
 

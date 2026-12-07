@@ -37,8 +37,8 @@ export default function AboutPage() {
           <Reveal>
             <div className="relative aspect-[4/5] overflow-hidden rounded-[1.75rem] bg-mist">
               <Image
-                src="/about/story.jpg"
-                alt="Annie working on her laptop"
+                src="/about/founder.jpg"
+                alt="Annie, co-founder of Clicked"
                 fill
                 sizes="(min-width: 768px) 480px, 100vw"
                 className="object-cover object-[50%_30%]"
