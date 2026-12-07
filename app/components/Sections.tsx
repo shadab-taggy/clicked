@@ -412,7 +412,7 @@ export function Work() {
       </Reveal>
 
       <div className="mt-12 grid gap-4">
-        <div className="grid gap-4 md:grid-cols-2">
+        <div className="grid gap-4">
           <Reveal className="overflow-hidden rounded-[1.75rem] bg-blush p-5 md:p-8">
             <div className="overflow-hidden rounded-2xl border border-moss/10 shadow-[0_20px_50px_-25px_rgba(61,68,56,0.5)]">
               <Image
@@ -420,7 +420,7 @@ export function Work() {
                 alt="Billing app dashboard showing sales, purchases, expenses and recent invoices"
                 width={1505}
                 height={690}
-                sizes="(min-width: 768px) 520px, 100vw"
+                sizes="(min-width: 1152px) 1050px, 100vw"
                 className="block h-auto w-full"
               />
             </div>
@@ -432,7 +432,7 @@ export function Work() {
                 alt="Billing app quotation form with length and width measurements, GST and totals"
                 width={1505}
                 height={690}
-                sizes="(min-width: 768px) 520px, 100vw"
+                sizes="(min-width: 1152px) 1050px, 100vw"
                 className="block h-auto w-full"
               />
             </div>
