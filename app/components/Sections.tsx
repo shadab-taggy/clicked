@@ -363,6 +363,41 @@ export function Work() {
           </Reveal>
         </div>
       </div>
+
+      <Reveal className="mt-4 grid items-center gap-8 overflow-hidden rounded-[1.75rem] bg-mist p-5 md:grid-cols-[1.3fr_1fr] md:gap-12 md:p-8">
+        <a
+          href="https://swift-softwares-site.vercel.app/"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="View the school management system project"
+          className="block overflow-hidden rounded-2xl border border-moss/10 shadow-[0_20px_50px_-25px_rgba(61,68,56,0.5)] transition-transform hover:-translate-y-0.5"
+        >
+          <Image
+            src="/work/school-dashboard.png"
+            alt="School management dashboard showing fees collected, expenses, salary paid and petty cash"
+            width={1078}
+            height={598}
+            sizes="(min-width: 768px) 640px, 100vw"
+            className="block h-auto w-full"
+          />
+        </a>
+        <div>
+          <p className="label mb-4 text-sage">Also built</p>
+          <h3 className="h-display text-3xl md:text-4xl">School management system</h3>
+          <p className="mt-4 font-light leading-relaxed">
+            A dashboard for running a school day to day: fee collection, expenses, staff salary and petty cash,
+            with students and pending payments in one view.
+          </p>
+          <a
+            href="https://swift-softwares-site.vercel.app/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="mt-6 inline-block text-sm font-medium underline underline-offset-4"
+          >
+            View the project
+          </a>
+        </div>
+      </Reveal>
     </section>
   );
 }
