@@ -20,7 +20,7 @@ export function Footer() {
               +971 52 102 6110
             </a>
           </p>
-          <p>City, UAE</p>
+          <p>Dubai, UAE</p>
         </div>
       </div>
       <p className="mt-10 text-xs text-moss/60">© 2026 Clicked. All rights reserved.</p>
