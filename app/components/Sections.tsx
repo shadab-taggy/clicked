@@ -364,50 +364,96 @@ export function Work() {
         </div>
       </div>
 
-      <Reveal className="mt-4 grid items-center gap-8 overflow-hidden rounded-[1.75rem] bg-mist p-5 md:grid-cols-[1.3fr_1fr] md:gap-12 md:p-8">
-        <div className="block overflow-hidden rounded-2xl border border-moss/10 shadow-[0_20px_50px_-25px_rgba(61,68,56,0.5)]">
-          <Image
-            src="/work/school-dashboard-live.png"
-            alt="School Management System dashboard showing fee collection, expenses and financial summary"
-            width={2544}
-            height={1363}
-            sizes="(min-width: 768px) 640px, 100vw"
-            className="block h-auto w-full"
-          />
-        </div>
-        <div>
-          <p className="label mb-4 text-sage">Case study: Education</p>
-          <h3 className="h-display text-3xl md:text-4xl">School management system</h3>
-          <p className="mt-4 font-light leading-relaxed">
-            A complete web-based admin system for a school to manage students, staff and money in one place: fee
-            collection with receipts, salary tracking, petty cash and a live financial dashboard. Admins can
-            generate bulk fees, track defaulters, export data and print salary slips, instead of juggling paper
-            registers and spreadsheets.
-          </p>
-        </div>
+      <Reveal className="mx-auto mt-24 max-w-2xl text-center">
+        <p className="label mb-4 text-sage">Case study: Education</p>
+        <h2 className="h-display text-4xl md:text-6xl">School management, in one place</h2>
+        <p className="mt-4 font-light">
+          A complete web-based admin system we built for a school to manage students, staff and money, replacing
+          paper registers and spreadsheets with one live dashboard.
+        </p>
       </Reveal>
 
-      <Reveal className="mt-4 grid items-center gap-8 overflow-hidden rounded-[1.75rem] bg-blush p-5 md:grid-cols-[1fr_1.3fr] md:gap-12 md:p-8">
-        <div className="md:order-1">
-          <p className="label mb-4 text-sage">Case study: Billing &amp; invoicing</p>
-          <h3 className="h-display text-3xl md:text-4xl">Offline billing &amp; invoicing app</h3>
-          <p className="mt-4 font-light leading-relaxed">
-            A local-first desktop billing app that generates GST-ready invoices from measurements, tracks every
-            client&apos;s full payment history and runs completely offline with one-click backup, with no monthly
-            fees. Built-in analytics show daily revenue, outstanding dues and top clients.
-          </p>
-        </div>
-        <div className="block overflow-hidden rounded-2xl border border-moss/10 shadow-[0_20px_50px_-25px_rgba(61,68,56,0.5)] md:order-2">
-          <Image
-            src="/work/billing-dashboard.jpg"
-            alt="Billing app dashboard showing sales, purchases, expenses and recent invoices"
-            width={1505}
-            height={690}
-            sizes="(min-width: 768px) 640px, 100vw"
-            className="block h-auto w-full"
-          />
-        </div>
+      <div className="mt-12 grid gap-4">
+        <Reveal className="overflow-hidden rounded-[1.75rem] bg-mist p-5 md:p-8">
+          <div className="overflow-hidden rounded-2xl border border-moss/10 shadow-[0_20px_50px_-25px_rgba(61,68,56,0.5)]">
+            <Image
+              src="/work/school-dashboard-live.png"
+              alt="School Management System dashboard showing fee collection, expenses and financial summary"
+              width={2544}
+              height={1363}
+              sizes="(min-width: 1152px) 1050px, 100vw"
+              className="block h-auto w-full"
+            />
+          </div>
+        </Reveal>
+        <Reveal delay={100} className="rounded-[1.75rem] bg-moss p-7 text-ivory md:p-9">
+          <ul className="grid gap-6 sm:grid-cols-3">
+            {[
+              ["Fee collection", "Bulk fee generation and receipts, with defaulters tracked."],
+              ["Staff & salary", "Salary tracking, petty cash and printable salary slips."],
+              ["Live dashboard", "Net balance, analytics and data export at a glance."],
+            ].map(([t, d]) => (
+              <li key={t}>
+                <p className="font-display text-xl">{t}</p>
+                <p className="mt-1 text-sm font-light opacity-75">{d}</p>
+              </li>
+            ))}
+          </ul>
+        </Reveal>
+      </div>
+
+      <Reveal className="mx-auto mt-24 max-w-2xl text-center">
+        <p className="label mb-4 text-sage">Case study: Billing &amp; invoicing</p>
+        <h2 className="h-display text-4xl md:text-6xl">Billing without the monthly fee</h2>
+        <p className="mt-4 font-light">
+          A local-first desktop billing app that generates GST-ready invoices from measurements and runs
+          completely offline, with one-click backup.
+        </p>
       </Reveal>
+
+      <div className="mt-12 grid gap-4">
+        <div className="grid gap-4 md:grid-cols-2">
+          <Reveal className="overflow-hidden rounded-[1.75rem] bg-blush p-5 md:p-8">
+            <div className="overflow-hidden rounded-2xl border border-moss/10 shadow-[0_20px_50px_-25px_rgba(61,68,56,0.5)]">
+              <Image
+                src="/work/billing-dashboard.jpg"
+                alt="Billing app dashboard showing sales, purchases, expenses and recent invoices"
+                width={1505}
+                height={690}
+                sizes="(min-width: 768px) 520px, 100vw"
+                className="block h-auto w-full"
+              />
+            </div>
+          </Reveal>
+          <Reveal delay={100} className="overflow-hidden rounded-[1.75rem] bg-mist p-5 md:p-8">
+            <div className="overflow-hidden rounded-2xl border border-moss/10 shadow-[0_20px_50px_-25px_rgba(61,68,56,0.5)]">
+              <Image
+                src="/work/billing-quotation.jpg"
+                alt="Billing app quotation form with length and width measurements, GST and totals"
+                width={1505}
+                height={690}
+                sizes="(min-width: 768px) 520px, 100vw"
+                className="block h-auto w-full"
+              />
+            </div>
+          </Reveal>
+        </div>
+        <Reveal delay={150} className="rounded-[1.75rem] bg-moss p-7 text-ivory md:p-9">
+          <ul className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+            {[
+              ["GST invoicing", "Invoices and quotes built from measurements."],
+              ["Client profiles", "Every client's full payment history in one place."],
+              ["Revenue analytics", "Daily revenue, outstanding dues and top clients."],
+              ["Local backup", "Runs offline with one-click backup."],
+            ].map(([t, d]) => (
+              <li key={t}>
+                <p className="font-display text-xl">{t}</p>
+                <p className="mt-1 text-sm font-light opacity-75">{d}</p>
+              </li>
+            ))}
+          </ul>
+        </Reveal>
+      </div>
     </section>
   );
 }
