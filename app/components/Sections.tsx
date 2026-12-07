@@ -390,14 +390,6 @@ export function Work() {
             generate bulk fees, track defaulters, export data and print salary slips, instead of juggling paper
             registers and spreadsheets.
           </p>
-          <a
-            href="https://swift-softwares-site.vercel.app/"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="mt-6 inline-block text-sm font-medium underline underline-offset-4"
-          >
-            View the project
-          </a>
         </div>
       </Reveal>
 
@@ -410,14 +402,6 @@ export function Work() {
             client&apos;s full payment history and runs completely offline with one-click backup, with no monthly
             fees. Built-in analytics show daily revenue, outstanding dues and top clients.
           </p>
-          <a
-            href="https://swift-softwares-site.vercel.app/"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="mt-6 inline-block text-sm font-medium underline underline-offset-4"
-          >
-            View the project
-          </a>
         </div>
         <a
           href="https://swift-softwares-site.vercel.app/"
