@@ -406,8 +406,8 @@ export function Work() {
         <p className="label mb-4 text-sage">Case study: Billing &amp; invoicing</p>
         <h2 className="h-display text-4xl md:text-6xl">Billing without the monthly fee</h2>
         <p className="mt-4 font-light">
-          A local-first desktop billing app that generates GST-ready invoices from measurements and runs
-          completely offline, with one-click backup.
+          Generates GST-ready invoices from measurements and runs completely offline, with one-click
+          backup.
         </p>
       </Reveal>
 
