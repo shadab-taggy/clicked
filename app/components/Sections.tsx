@@ -402,7 +402,6 @@ export function Work() {
       </div>
 
       <Reveal className="mx-auto mt-24 max-w-2xl text-center">
-        <p className="label mb-4 text-sage">Case study: Billing &amp; invoicing</p>
         <h2 className="h-display text-4xl md:text-6xl">Billing without the monthly fee</h2>
         <p className="mt-4 font-light">
           Generates GST-ready invoices from measurements and runs completely offline, with one-click
