@@ -8,7 +8,7 @@ export function Hero() {
   return (
     <section id="top" className="mx-auto grid max-w-6xl items-center gap-10 px-5 pb-20 pt-14 md:grid-cols-[0.82fr_1fr] md:pt-24">
       <div>
-        <p className="label rise mb-6 text-moss">A business &amp; tech advisory agency</p>
+        <p className="label rise mb-6 text-sage">A business &amp; tech advisory agency</p>
         <h1 className="h-display rise text-[clamp(2.1rem,4.6vw,3.7rem)]" style={{ animationDelay: "80ms" }}>
           Built by those that needed us.
         </h1>
