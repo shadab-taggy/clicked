@@ -6,7 +6,7 @@ import { Reveal } from "./Reveal";
 
 export function Hero() {
   return (
-    <section id="top" className="mx-auto grid max-w-6xl items-center gap-10 px-5 pb-20 pt-14 md:grid-cols-[1fr_1fr] md:pt-24">
+    <section id="top" className="mx-auto grid max-w-6xl items-center gap-10 px-5 pb-20 pt-14 md:grid-cols-[0.82fr_1fr] md:pt-24">
       <div>
         <p className="label rise mb-6 text-moss">Built by those that needed us</p>
         <h1 className="h-display rise text-[clamp(2.1rem,4.6vw,3.7rem)]" style={{ animationDelay: "80ms" }}>
@@ -33,7 +33,7 @@ export function Hero() {
         </div>
       </div>
 
-      <div className="rise mx-auto grid w-full max-w-[616px] grid-cols-2 gap-4" style={{ animationDelay: "200ms" }}>
+      <div className="rise mx-auto grid w-full max-w-[680px] grid-cols-2 gap-4" style={{ animationDelay: "200ms" }}>
         {[
           { src: "/hero/annie-laptop.jpg", alt: "Annie, co-founder of Clicked, sitting with her laptop", pos: "object-[50%_30%]", offset: "" },
           { src: "/hero/mark-laptop.jpg", alt: "Mark, co-founder of Clicked, smiling at his laptop", pos: "object-[50%_25%]", offset: "mt-10 md:mt-14" },
@@ -44,7 +44,7 @@ export function Hero() {
               alt={p.alt}
               fill
               priority
-              sizes="(min-width: 768px) 308px, 50vw"
+              sizes="(min-width: 768px) 340px, 50vw"
               className={`object-cover ${p.pos}`}
             />
           </div>
