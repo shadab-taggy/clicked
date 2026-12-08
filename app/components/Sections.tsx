@@ -33,17 +33,22 @@ export function Hero() {
         </div>
       </div>
 
-      <div className="rise mx-auto w-full max-w-[460px]" style={{ animationDelay: "200ms" }}>
-        <div className="relative aspect-[2/3] overflow-hidden rounded-[2rem] bg-mist">
-          <Image
-            src="/hero/annie-laptop.jpg"
-            alt="Annie, co-founder of Clicked, sitting with her laptop"
-            fill
-            priority
-            sizes="(min-width: 768px) 460px, 100vw"
-            className="object-cover"
-          />
-        </div>
+      <div className="rise mx-auto grid w-full max-w-[560px] grid-cols-2 gap-4" style={{ animationDelay: "200ms" }}>
+        {[
+          { src: "/hero/annie-laptop.jpg", alt: "Annie, co-founder of Clicked, sitting with her laptop", pos: "object-[50%_30%]", offset: "" },
+          { src: "/hero/mark-laptop.jpg", alt: "Mark, co-founder of Clicked, smiling at his laptop", pos: "object-[50%_25%]", offset: "mt-10 md:mt-14" },
+        ].map((p) => (
+          <div key={p.src} className={`relative aspect-[3/4] overflow-hidden rounded-[1.75rem] bg-mist ${p.offset}`}>
+            <Image
+              src={p.src}
+              alt={p.alt}
+              fill
+              priority
+              sizes="(min-width: 768px) 280px, 50vw"
+              className={`object-cover ${p.pos}`}
+            />
+          </div>
+        ))}
       </div>
     </section>
   );
