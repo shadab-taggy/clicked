@@ -22,7 +22,7 @@ const dmSerif = DM_Serif_Display({
 });
 
 export const metadata: Metadata = {
-  title: "Clicked. — Business & tech advisory, and the software to build it",
+  title: "Clicked - Business and tech advisory",
   description:
     "Clicked is a business and tech advisory that also builds the software: websites, mobile and desktop apps, CRM, AI solutions and dashboards.",
 };

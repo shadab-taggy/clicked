@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Footer } from "../components/Footer";
 import { Nav } from "../components/Nav";
-import { Community, PeopleBehindClicked, TeamHero, TechTeam, Values } from "./sections";
+import { Community, OurStory, PeopleBehindClicked, TeamHero, TechTeam, Values } from "./sections";
 
 export const metadata: Metadata = {
   title: "Clicked — Meet the team",
@@ -17,6 +17,7 @@ export default function TeamPage() {
         <TeamHero />
         <Values />
         <PeopleBehindClicked />
+        <OurStory />
         <TechTeam />
         <Community />
       </main>

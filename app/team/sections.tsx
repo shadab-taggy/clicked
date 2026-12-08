@@ -164,3 +164,45 @@ export function Community() {
     </section>
   );
 }
+
+const story = [
+  "Mark and Annie have spent decades building and running businesses, working hands-on with technology along the way. They’ve seen what works, what doesn’t, and what quietly costs people far more than it should.",
+  "Annie learned that last lesson the hard way. Early on, she trusted a tech agency with her business and lost her life savings in the process. It was a huge learning curve, but it opened her eyes to how things shouldn’t be handled, and how easy it is for good people with big ideas to be taken advantage of.",
+  "That’s why Clicked exists. Mark and Annie wanted to take everything they’ve learned, the wins and the hard knocks, and use it to help others build with confidence.",
+];
+
+export function OurStory() {
+  return (
+    <section className="bg-mist/60">
+      <div className="mx-auto grid max-w-6xl items-start gap-10 px-5 py-16 md:grid-cols-[0.9fr_1.1fr] md:gap-16 md:py-24">
+        <Reveal>
+          <div className="relative aspect-[4/5] overflow-hidden rounded-[1.75rem] bg-mist">
+            <Image
+              src="/team/annie-story.jpg"
+              alt="Annie, co-founder of Clicked"
+              fill
+              sizes="(min-width: 768px) 480px, 100vw"
+              className="object-cover object-[50%_30%]"
+            />
+          </div>
+        </Reveal>
+        <div className="flex flex-col gap-6 text-lg leading-relaxed text-moss/80 md:pt-4">
+          {story.map((p, i) => (
+            <Reveal key={i} delay={i * 80}>
+              <p>{p}</p>
+            </Reveal>
+          ))}
+          <Reveal delay={240}>
+            <blockquote className="border-l-2 border-sage pl-5">
+              <p className="font-display text-2xl leading-snug text-moss">
+                “I wish I had something like this, that’s affordable, relatable and seamless, which is why
+                Clicked has been created.”
+              </p>
+              <footer className="mt-3 text-base text-moss/70">Annie Stacey, Co-Founder</footer>
+            </blockquote>
+          </Reveal>
+        </div>
+      </div>
+    </section>
+  );
+}
