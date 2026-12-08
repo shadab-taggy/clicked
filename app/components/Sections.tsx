@@ -2,6 +2,7 @@
 
 import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
+import { ENQUIRY_ENDPOINT } from "./config";
 import { Reveal } from "./Reveal";
 
 export function Hero() {
@@ -794,6 +795,8 @@ const types = ["Website", "Mobile app", "Desktop app", "CRM", "AI solution", "Da
 
 export function Contact() {
   const [sent, setSent] = useState(false);
+  const [sending, setSending] = useState(false);
+  const [failed, setFailed] = useState(false);
 
   return (
     <section id="contact" className="mx-auto max-w-6xl px-5 py-12">
@@ -819,13 +822,33 @@ export function Contact() {
             </div>
           ) : (
             <form
-              onSubmit={(e) => {
+              onSubmit={async (e) => {
                 e.preventDefault();
-                // Static site, so there is no server to post to: open the visitor's mail app, pre-filled.
-                const data = new FormData(e.currentTarget);
-                const body = `Name: ${data.get("name")}\nEmail: ${data.get("email")}\nNeed: ${data.get("type")}\n\n${data.get("message")}`;
-                window.location.href = `mailto:hello@it-clicked.com?subject=${encodeURIComponent(`Enquiry from ${data.get("name")}`)}&body=${encodeURIComponent(body)}`;
-                setSent(true);
+                const form = e.currentTarget;
+                const data = Object.fromEntries(new FormData(form)) as Record<string, string>;
+                if (!ENQUIRY_ENDPOINT) {
+                  // No endpoint configured: open the visitor's mail app, pre-filled.
+                  const body = `Name: ${data.name}\nEmail: ${data.email}\nNeed: ${data.type}\n\n${data.message}`;
+                  window.location.href = `mailto:hello@it-clicked.com?subject=${encodeURIComponent(`Enquiry from ${data.name}`)}&body=${encodeURIComponent(body)}`;
+                  setSent(true);
+                  return;
+                }
+                setSending(true);
+                setFailed(false);
+                try {
+                  // text/plain keeps this a "simple" request, so the browser sends no CORS preflight to Apps Script
+                  await fetch(ENQUIRY_ENDPOINT, {
+                    method: "POST",
+                    mode: "no-cors",
+                    headers: { "Content-Type": "text/plain;charset=utf-8" },
+                    body: JSON.stringify(data),
+                  });
+                  setSent(true);
+                } catch {
+                  setFailed(true);
+                } finally {
+                  setSending(false);
+                }
               }}
               className="grid gap-3"
             >
@@ -862,11 +885,18 @@ export function Contact() {
                   className="rounded-xl border border-ivory/20 bg-ivory/10 px-4 py-3 text-base outline-none transition-colors focus:border-sage"
                 />
               </label>
+              <input name="website" tabIndex={-1} autoComplete="off" aria-hidden className="hidden" />
+              {failed && (
+                <p role="alert" className="text-sm">
+                  Sorry, that didn’t send. Please try again or email hello@it-clicked.com.
+                </p>
+              )}
               <button
                 type="submit"
-                className="mt-2 rounded-full bg-ivory px-6 py-3.5 text-sm font-medium text-moss transition-transform active:scale-[0.97]"
+                disabled={sending}
+                className="mt-2 rounded-full bg-ivory px-6 py-3.5 text-sm font-medium text-moss transition-transform active:scale-[0.97] disabled:opacity-60"
               >
-                Book a discovery call
+                {sending ? "Sending…" : "Send message"}
               </button>
             </form>
           )}
