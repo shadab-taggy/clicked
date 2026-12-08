@@ -7,8 +7,10 @@ const HEADERS = ["Date", "Name", "Email", "What they need", "Message", "Status"]
 const TYPES = ["Website", "Mobile app", "Desktop app", "CRM", "AI solution", "Dashboard", "Business advice", "SEO / AEO"];
 
 // Limits per hour, across all visitors. Real enquiries stay far below these; a flood hits them.
+// Nothing is ever thrown away: past the row limit an enquiry is still saved, but its Status says
+// "Over limit - check" so spam is easy to spot and a real lead is never lost.
 const MAX_ROWS_PER_HOUR = 30;
-const MAX_EMAILS_PER_HOUR = 10; // rows are still saved past this, only the alert email is skipped
+const MAX_EMAILS_PER_HOUR = 10; // past this, only the alert email is skipped
 const DUPLICATE_WINDOW_SECONDS = 600; // the same name + email + message within 10 minutes is ignored
 
 function clean(v, max) {
@@ -46,7 +48,7 @@ function doPost(e) {
     if (cache.get("dup_" + digest)) return out({ ok: true });
     cache.put("dup_" + digest, "1", DUPLICATE_WINDOW_SECONDS);
 
-    if (bump(cache, "rows") > MAX_ROWS_PER_HOUR) return out({ ok: true }); // over the cap: drop quietly
+    const overLimit = bump(cache, "rows") > MAX_ROWS_PER_HOUR;
 
     const ss = SpreadsheetApp.getActiveSpreadsheet();
     let sheet = ss.getSheetByName(TAB);
@@ -56,9 +58,9 @@ function doPost(e) {
       sheet.setFrozenRows(1);
       sheet.getRange(1, 1, 1, HEADERS.length).setFontWeight("bold");
     }
-    sheet.appendRow([new Date(), name, email, type, message, "New"]);
+    sheet.appendRow([new Date(), name, email, type, message, overLimit ? "Over limit - check" : "New"]);
 
-    if (bump(cache, "emails") <= MAX_EMAILS_PER_HOUR) {
+    if (!overLimit && bump(cache, "emails") <= MAX_EMAILS_PER_HOUR) {
       MailApp.sendEmail({
         to: NOTIFY,
         replyTo: email,
