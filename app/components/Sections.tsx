@@ -900,6 +900,9 @@ export function Contact() {
               >
                 {sending ? "Sending…" : "Send message"}
               </button>
+              <p className="text-xs font-light opacity-70">
+                We’ll only use your details to reply to your enquiry. We don’t share them.
+              </p>
             </form>
           )}
         </div>
