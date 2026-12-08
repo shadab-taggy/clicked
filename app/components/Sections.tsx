@@ -738,14 +738,13 @@ export function WorkWithUs() {
         <Reveal className="mx-auto mt-16 max-w-2xl border-t border-moss/15 pt-14 text-center">
           <h3 className="h-display text-3xl md:text-4xl">Who we work with</h3>
           <p className="mt-4 font-light leading-relaxed text-moss/80">
-            Our experience is mainly with businesses in the UAE and the UK, so we understand the opportunities
-            and challenges in both markets. That said, we’re happy to work with clients further afield
-            depending on what you need, so if you’re based elsewhere, just get in touch.
+            Our experience is mainly with businesses in the UAE and the UK, so we know the opportunities and
+            challenges in both markets. We’re also open to clients further afield, so if you’re based
+            elsewhere, just get in touch.
           </p>
           <p className="mt-4 font-light leading-relaxed text-moss/80">
-            We’re selective about who we work with because we want every partnership to be a good one. That
-            works both ways, and we’d always rather be honest upfront than take on a project we can’t do
-            justice to.
+            We’re selective about the partnerships we take on, because we want each one to be a good fit for
+            both sides. If we feel we can’t accommodate a project, we’ll always tell you upfront.
           </p>
           <a
             href="#contact"
