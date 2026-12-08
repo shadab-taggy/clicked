@@ -837,12 +837,13 @@ export function Contact() {
                 setFailed(false);
                 try {
                   // text/plain keeps this a "simple" request, so the browser sends no CORS preflight to Apps Script
-                  await fetch(ENQUIRY_ENDPOINT, {
+                  const res = await fetch(ENQUIRY_ENDPOINT, {
                     method: "POST",
-                    mode: "no-cors",
                     headers: { "Content-Type": "text/plain;charset=utf-8" },
                     body: JSON.stringify(data),
                   });
+                  const result = await res.json();
+                  if (!result.ok) throw new Error("rejected");
                   setSent(true);
                 } catch {
                   setFailed(true);
@@ -862,6 +863,7 @@ export function Contact() {
                     required
                     name={f.id}
                     type={f.type}
+                    {...(f.id === "email" ? { pattern: ".+@.+\\..+", title: "Please enter a full email address, like name@example.com" } : {})}
                     className="rounded-xl border border-ivory/20 bg-ivory/10 px-4 py-3 text-base outline-none transition-colors focus:border-sage"
                   />
                 </label>
@@ -888,7 +890,7 @@ export function Contact() {
               <input name="website" tabIndex={-1} autoComplete="off" aria-hidden className="hidden" />
               {failed && (
                 <p role="alert" className="text-sm">
-                  Sorry, that didn’t send. Please try again or email hello@it-clicked.com.
+                  Sorry, that didn’t go through. Please check your name and email address and try again, or email hello@it-clicked.com.
                 </p>
               )}
               <button
