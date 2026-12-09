@@ -178,7 +178,7 @@ export function OurStory() {
         <Reveal>
           <div className="relative aspect-[4/5] overflow-hidden rounded-[1.75rem] bg-mist">
             <Image
-              src="/team/annie-story.jpg"
+              src="/team/annie.jpg"
               alt="Annie, co-founder of Clicked"
               fill
               sizes="(min-width: 768px) 480px, 100vw"

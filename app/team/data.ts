@@ -11,7 +11,7 @@ export const values = [
 
 export const people: Person[] = [
   { name: "Mark Leeming", role: "Founder", tone: "mist", photo: "/team/mark.jpg" },
-  { name: "Annie Stacey", role: "Founder", tone: "blush", photo: "/team/annie.jpg" },
+  { name: "Annie Stacey", role: "Founder", tone: "blush", photo: "/team/annie-story.jpg" },
 ];
 
 export const techTeam: Person[] = [
