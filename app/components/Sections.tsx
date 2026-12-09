@@ -34,7 +34,7 @@ export function Hero() {
         </div>
       </div>
 
-      <div className="rise mx-auto grid w-full max-w-[680px] grid-cols-2 gap-4" style={{ animationDelay: "200ms" }}>
+      <div className="rise mx-auto grid w-full max-w-[680px] grid-cols-1 gap-4 sm:grid-cols-2" style={{ animationDelay: "200ms" }}>
         {[
           { src: "/hero/annie-laptop.jpg", alt: "Annie, co-founder of Clicked, sitting with her laptop", pos: "object-[50%_30%]", offset: "" },
           { src: "/hero/mark-laptop.jpg", alt: "Mark, co-founder of Clicked, smiling at his laptop", pos: "object-[50%_25%]", offset: "md:mt-14" },
